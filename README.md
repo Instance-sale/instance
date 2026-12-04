@@ -1,5 +1,11 @@
 <div align="center">
 
+ ⚠️ **REPOSITORY ARCHIVED AND MOVED**
+
+ This project is no longer maintained here. Active development has moved to **[New Repository Name](https://github.com/sumamakhan761/tryinstance)**.
+
+ Please visit the new repository for the latest updates, bug fixes, issues, and pull requests.
+
 # Instance
 
 **The open-source Manychat alternative. Scale your audience with zero subscription fees.**

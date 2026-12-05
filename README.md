@@ -2,7 +2,7 @@
 
  ⚠️ **REPOSITORY ARCHIVED AND MOVED**
 
- This project is no longer maintained here. Active development has moved to **[New Repository Name](https://github.com/sumamakhan761/tryinstance)**.
+ This project is no longer maintained here. Active development has moved to **[Tryinstance](https://github.com/sumamakhan761/tryinstance)**.
 
  Please visit the new repository for the latest updates, bug fixes, issues, and pull requests.
 
